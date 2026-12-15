@@ -1,0 +1,13 @@
+[package]
+name = "helmr"
+version = "0.1.0"
+edition = "2024"
+description = "A customizable terminal dashboard for managing coding agents in Herdr."
+repository = "https://github.com/hexaquarks/helmr"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+# Debug output can overwrite the terminal display.
+dbg_macro = "deny"
