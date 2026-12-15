@@ -1,0 +1,2 @@
+# Match Cargo's formatting when editors invoke rustfmt directly.
+style_edition = "2024"
